@@ -2561,11 +2561,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/runtime", [\
-      ["npm:7.22.3", {\
-        "packageLocation": "./.yarn/cache/@babel-runtime-npm-7.22.3-0fd780f66a-dd90955658.zip/node_modules/@babel/runtime/",\
+      ["npm:7.29.2", {\
+        "packageLocation": "./.yarn/cache/@babel-runtime-npm-7.29.2-b49cad1c67-f55ba4052a.zip/node_modules/@babel/runtime/",\
         "packageDependencies": [\
-          ["@babel/runtime", "npm:7.22.3"],\
-          ["regenerator-runtime", "npm:0.13.11"]\
+          ["@babel/runtime", "npm:7.29.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9800,7 +9799,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/date-fns-npm-2.30.0-895c790e0f-70b3e8ea7a.zip/node_modules/date-fns/",\
         "packageDependencies": [\
           ["date-fns", "npm:2.30.0"],\
-          ["@babel/runtime", "npm:7.22.3"]\
+          ["@babel/runtime", "npm:7.29.2"]\
         ],\
         "linkType": "HARD"\
       }]\
